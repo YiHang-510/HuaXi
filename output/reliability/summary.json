@@ -1,0 +1,14 @@
+{
+  "input_file": "data\\SIEMCT_000000944.csv",
+  "total_events": 165520,
+  "tube_count": 3,
+  "max_reliability": 71.0,
+  "min_reliability": 67.23,
+  "outputs": {
+    "feature_baseline": "output\\reliability\\feature_baseline.json",
+    "tube_reliability": "output\\reliability\\tube_reliability.csv",
+    "daily_reliability": "output\\reliability\\daily_reliability.csv",
+    "top_risk_events": "output\\reliability\\top_risk_events.csv",
+    "report": "output\\reliability\\report.md"
+  }
+}
